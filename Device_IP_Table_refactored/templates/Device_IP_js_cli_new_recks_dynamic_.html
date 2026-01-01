@@ -1,0 +1,2733 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Alpha Devices</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel= "stylesheet"  href= "/static/style_IP_1.css" />  <!-- link to css file including all styling of current html--> 
+
+<style>
+
+body {
+  font-family: Arial;
+  color: black;
+  //background-image: url("https://www.racksolutions.com/news/app/uploads/AdobeStock_90603827-scaled.jpeg");
+  background-color: #acacac;
+}
+
+.cli_host {
+		font-size: 18px;
+		text-align: center;
+		font-weight: bold;
+		color: purple;
+}
+
+/* Style the tab */
+.tab {
+  overflow: hidden;
+  border: 1px #ccc;
+  background-color: #efefef;
+  width: 100%;
+}
+
+/* Style the buttons inside the tab */
+.tab button {
+  background-color: inherit;
+  float: left;
+  border: 1px solid #ccc;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+  font-size: 18px;
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+  background-color: #ddd;
+}
+
+/* Create an active/current tablink class */
+.tab button.active {
+  background-color: #abc;
+}
+
+</style>
+
+</head>
+
+    <body>
+	
+	<div id="logo">
+	<h1 style= "font-size: 40px; color:black; width: 100%" ALIGN=CENTER> <img src="https://www.packetlight.com/images/logo-packetlight.svg?3" alt="Packetlight logo" ALIGN=LEFT width="200" height="80"> PL Alpha devices</h1>
+	<!--br-->
+	<!--img src="https://www.packetlight.com/images/logo-packetlight.svg?3" alt="Packetlight logo" width="150" height="60"-->
+	<!--img src="templates/2000M_Front_View.jpg" height="400" width="1000" alt="A cool dog" /-->
+	<!--img src="templates/logo.png" /-->
+	</div>
+		
+		<!-- <div class="tab"> -->
+		  <!-- <button class="tablinks active" onclick="openCategory(event, 'Devices')">Devices</button> -->
+		  <!-- <button class="tablinks" onclick="openCategory(event, 'Generator_viavi')">Viavi</button> -->
+		  <!-- <button class="tablinks" onclick="openCategory(event, 'Generator_veex')">Veex</button> -->
+		  <!-- <button class="tablinks" onclick="openCategory(event, 'Polatis')">Polatis</button> -->
+		<!-- </div>	 -->
+			
+		
+		
+		<form id="form" action="/" method = "POST">
+		
+			
+			<div id ="Devices" class="type_tabs" style="display:block">
+			
+			<div id ="Cli_map"> <!--Button that activate the function for mapping all cli ports-->
+			<!--button name="refresh_cli" value="refresh_cli" onclick="Cli_mapping_js()" class="button button1">Refresh Cli mapping</button-->
+			<!--label id="CliInProgress" style="visibility: hidden; color: red; position: static;">&nbsp;&nbsp;&nbsp;&nbsp; Please wait while mapping CLI ports. It may take several minutes....&nbsp;&nbsp;&nbsp;&nbsp
+			<progress  max="100"></progress>
+			</label-->
+			<label id="CliTimeStamp" style="visibility: hidden; color: black; position: static;">The last Cli update occurred on: <span id="UnixtimeCli" style="color:darkolivegreen;font-weight:bold"></span></label>
+			</div>
+			
+			<div id ="row" class="row">
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="myTable_0" class="devices_table">
+			<thead>
+			  <tr>
+				<th colspan="2" style="background-color:#3f4fd5; font-size:140%;">RECK 1</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Device IP</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label></td>
+					</td>
+					<td>	
+					<select name="name_0" id="name_00" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_0" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>
+					<select name="name_1" id="name_01" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_1" class="button button1">Submit</button></td>
+					
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>
+					<select name="name_2" id="name_02" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_2" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_3" id="name_03" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_3" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_4" id="name_04" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_4" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_5" id="name_05" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_5" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_6" id="name_06" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_6" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_7" id="name_07" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_7" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_8" id="name_08" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_8" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_9" id="name_09" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_9" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_010" id="name_010" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_010" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_011" id="name_011" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_011" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_012" id="name_012" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000M" value="Submit_012" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				 
+				  
+			 </tbody>
+			</table>
+
+			</div>
+		
+
+			<div class="column">
+
+			<table id="myTable_1" class="devices_table">
+			  <thead>
+				  <tr>
+				  <th colspan="2" style="background-color:#3f4fd5; font-size:140%;">RECK 2</th>
+				  </tr>
+				 
+				  <tr>
+					<th>Device IP</th>
+					<th>Owner</th>
+				  </tr>
+			  </thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td >	
+					<select name="name_10" id="name_10" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_10" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>
+					<select name="name_11" id="name_11" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_11" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_12" id="name_12" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_12" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_13" id="name_13" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_13" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_14" id="name_14" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_14" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_15" id="name_15" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_15" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_16" id="name_16" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_16" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_17" id="name_17" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_17" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_18" id="name_18" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_18" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_19" id="name_19" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_19" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_110" id="name_110" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_110" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_111" id="name_111" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_111" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_112" id="name_112" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_112" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_113" id="name_113" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_113" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_114" id="name_114" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_114" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_115" id="name_115" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_115" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_116" id="name_116" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_116" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_117" id="name_117" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_117" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_118" id="name_118" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000ADS" value="Submit_118" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  
+			  </tbody>
+			</table>
+			
+			</div>
+		
+			<div class="column" style="display:none">
+		
+		    <table id="myTable_2" class="devices_table">
+			  <thead>
+				  <tr>
+				  <th colspan="2" style="background-color:#3f4fd5; font-size:140%;">RECK 0</th>
+				  </tr>
+				 
+				  <tr>
+					<th>Device IP</th>
+					<th>Owner</th>
+				  </tr>
+			  </thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>
+					<select name="name_20" id="name_20" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_1000TE" value="Submit_20" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>
+					<select name="name_21" id="name_21" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_1000TE" value="Submit_21" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_22" id="name_22" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_22" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_23" id="name_23" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_23" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_24" id="name_24" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_24" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_25" id="name_25" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_25" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_26" id="name_26" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_26" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_27" id="name_27" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_27" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_28" id="name_28" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_28" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_29" id="name_29" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_29" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_210" id="name_210" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_210" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_211" id="name_211" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_211" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_212" id="name_212" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">				
+					<button name="Submit_1000TE" value="Submit_212" class="button button1">Submit</button></td>
+				  </tr>
+			  </tbody>
+			</table>
+			
+			</div>
+			
+			
+			<div class="column">
+	
+			<table id="myTable_3" class="devices_table">
+				<thead>
+				  <tr>
+					<th colspan="2" style="background-color:#3f4fd5; font-size:140%;">RECK 3</th>
+				  </tr>
+			 
+				  <tr>
+					<th>Device IP</th>
+					<th>Owner</th>
+				  </tr>
+				</thead>
+				<tbody>
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>
+					<select name="name_30" id="name_30" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">			
+					<button name="Submit_2000T" value="Submit_30" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>
+					<select name="name_31" id="name_31" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_31" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_32" id="name_32" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_32" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_33" id="name_33" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_33" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_34" id="name_34" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_34" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_35" id="name_35" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_35" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_36" id="name_36" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_36" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_37" id="name_37" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_37" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_38" id="name_38" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_38" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_39" id="name_39" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_39" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_310" id="name_310" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_310" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_311" id="name_311" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_311" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_312" id="name_312" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_312" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_313" id="name_313" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_313" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_314" id="name_314" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_2000T" value="Submit_314" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				</tbody>  
+			</table>
+			
+			</div>
+		
+			
+			<div class="column">
+			
+			
+			<table id="myTable_4" class="devices_table">
+			 <thead>
+				  <tr>
+					<th colspan="2" style="background-color:#3f4fd5; font-size:140%;">RECK 4</th>
+				  </tr>
+				 
+				  <tr>
+					<th>Device IP</th>
+					<th>Owner</th>
+				  </tr>
+			 </thead>
+			 <tbody>
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_40" id="name_40" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_4000T" value="Submit_40" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>
+					<select name="name_41" id="name_41" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_4000T" value="Submit_41" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_42" id="name_42" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<button name="Submit_4000T" value="Submit_42" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_43" id="name_43" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_43" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_44" id="name_44" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_44" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_45" id="name_45" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_45" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_46" id="name_46" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_46" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_47" id="name_47" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_47" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_48" id="name_48" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_48" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_49" id="name_49" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_49" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_410" id="name_410" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_410" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_411" id="name_411" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_411" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_412" id="name_412" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_412" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><a class="devices_port_json" target="_blank"></a>
+					<br>
+					<br>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<select name="name_413" id="name_413" class="arr" ></select>
+					<br>
+					<input type="text" size="7" class="owner"> 
+					<button name="Submit_4000T" value="Submit_413" class="button button1">Submit</button></td>
+				  </tr>
+				  
+			 </tbody>
+			</table>
+			
+			</div>
+		
+			
+			<div class="column">
+			
+			<table id="myTable_5" class="devices_table">
+			<thead>
+			  <tr>
+			  <th colspan="2" style="background-color:#3f4fd5; font-size:140%;">RECK 5</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Device IP</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>	 
+			<tbody>
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>
+				<select name="name_50" id="name_50" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_50" class="button button1">Submit</button></td>
+		
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>
+				<select name="name_51" id="name_51" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_51" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_52" id="name_52" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_52" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_53" id="name_53" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_53" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_54" id="name_54" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_54" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_55" id="name_55" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_55" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_56" id="name_56" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_56" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_57" id="name_57" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_57" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_58" id="name_58" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_58" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_59" id="name_59" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_59" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_510" id="name_510" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_510" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_510" id="name_510" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_510" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_511" id="name_511" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_511" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_512" id="name_512" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_512" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_513" id="name_5513" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_513" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_514" id="name_514" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_514" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_515" id="name_515" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_515" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_516" id="name_516" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_516" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_517" id="name_517" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_517" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_518" id="name_518" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_518" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_519" id="name_519" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_519" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_520" id="name_520" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_520" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_520" id="name_520" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_520" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_521" id="name_521" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000M" value="Submit_521" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  
+			  
+			</tbody> 
+			</table>
+			
+			</div>
+			
+			
+			<div class="column">
+			
+			<table id="myTable_6" class="devices_table">
+			<thead>
+			  <tr>
+			  <th colspan="2" style="background-color:#3f4fd5; font-size:140%;">RECK 6</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Device IP</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>	 
+			<tbody>
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>
+				<select name="name_60" id="name_60" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_60" class="button button1">Submit</button></td>
+		
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>
+				<select name="name_61" id="name_61" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_61" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_62" id="name_62" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_62" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_63" id="name_63" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_63" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_64" id="name_64" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_64" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_65" id="name_65" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_65" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_66" id="name_66" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_66" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_67" id="name_67" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_67" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_68" id="name_68" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_68" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_69" id="name_69" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_69" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_610" id="name_610" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_610" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_610" id="name_610" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_610" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_611" id="name_611" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_611" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_612" id="name_612" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_612" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_613" id="name_613" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_613" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_614" id="name_614" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_614" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_615" id="name_615" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_615" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_616" id="name_616" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_616" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_617" id="name_617" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_617" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  <tr>
+				<td><a class="devices_port_json" target="_blank"></a>
+				<br>
+				<br>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<select name="name_618" id="name_618" class="arr" ></select>
+				<br>
+				<input type="text" size="7" class="owner">
+				<button name="Submit_4000G" value="Submit_618" class="button button1">Submit</button></td>
+			  </tr>
+			  
+			  
+			</tbody> 
+			</table>
+			
+			</div>
+			
+			
+			</div>
+			
+		</div>
+		
+		<div id="Generator_viavi" class="type_tabs" style="display:none">
+		  <div id ="row" class="row">
+		  
+		  
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_2" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" style="background-color:#3f4fd5; font-size:120%;">Slot 2</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_20" id="viavi_20" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_2" value="Submit_Viavi_20" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_21" id="viavi_21" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_2" value="Submit_Viavi_21" class="button button1">Submit</button></td>
+					
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_22" id="viavi_22" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_2" value="Submit_Viavi_22" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_23" id="viavi_23" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_2" value="Submit_Viavi_23" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+	
+			 </tbody>
+			 </table>
+					</div>
+					
+					
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_3" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" style="background-color:#3f4fd5; font-size:120%;">Slot 3</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_30" id="viavi_30" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_3" value="Submit_Viavi_30" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_31" id="viavi_31" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_3" value="Submit_Viavi_31" class="button button1">Submit</button></td>
+					
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_32" id="viavi_32" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_3" value="Submit_Viavi_32" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_33" id="viavi_33" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_3" value="Submit_Viavi_33" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+	
+			 </tbody>
+			 </table>
+					</div>
+					
+					
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_4" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" style="background-color:#3f4fd5; font-size:120%;">Slot 4</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_40" id="viavi_40" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_4" value="Submit_Viavi_40" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_41" id="viavi_41" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_4" value="Submit_Viavi_41" class="button button1">Submit</button></td>
+					
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_42" id="viavi_42" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_4" value="Submit_Viavi_42" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_43" id="viavi_43" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_4" value="Submit_Viavi_43" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+	
+			</tbody>
+			</table>
+			</div>
+					
+			
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_5" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" style="background-color:#3f4fd5; font-size:120%;">Slot 5</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_50" id="viavi_50" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_5" value="Submit_Viavi_50" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_51" id="viavi_51" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_5" value="Submit_Viavi_51" class="button button1">Submit</button></td>
+					
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_52" id="viavi_52" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_5" value="Submit_Viavi_52" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_53" id="viavi_53" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_5" value="Submit_Viavi_53" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+	
+			</tbody>
+			</table>
+			</div>			
+			
+
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_6" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" style="background-color:#3f4fd5; font-size:120%;">Slot 6</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_60" id="viavi_60" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_6" value="Submit_Viavi_60" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_61" id="viavi_61" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_6" value="Submit_Viavi_61" class="button button1">Submit</button></td>
+					
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_62" id="viavi_62" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_6" value="Submit_Viavi_62" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_63" id="viavi_63" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_6" value="Submit_Viavi_63" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+	
+			</tbody>
+			</table>
+			</div>
+
+			
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_7" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" style="background-color:#3f4fd5; font-size:120%;">Slot 7</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_70" id="viavi_70" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_7" value="Submit_Viavi_70" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_71" id="viavi_71" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_7" value="Submit_Viavi_71" class="button button1">Submit</button></td>
+					
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<select name="viavi_72" id="viavi_72" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_7" value="Submit_Viavi_72" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>	
+					<select name="viavi_73" id="viavi_73" class="arr"></select>
+					<br>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					<br>
+					<button name="Submit_slot_7" value="Submit_Viavi_73" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+	
+			</tbody>
+			</table>
+			</div>
+					
+				</div>
+			</div>
+		
+		<div id="Generator_veex" class="type_tabs" style="display:none">
+		  <div id ="row" class="row">
+		  
+		  
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="VeexSlot_2" class="veex_table">
+			<thead>
+			  <tr>
+				<th colspan="2" style="background-color:#3f4fd5; font-size:120%;">Slot 3</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<select name="veex_20" id="veex_20" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_veex_slot_3" value="Submit_Veex_20" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>
+					<select name="veex_21" id="veex_21" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_veex_slot_3" value="Submit_Veex_21" class="button button1">Submit</button></td>
+					
+				  </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>
+					<select name="veex_22" id="veex_22" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_veex_slot_3" value="Submit_Veex_22" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<select name="veex_23" id="veex_23" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_veex_slot_3" value="Submit_Veex_23" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<select name="veex_24" id="veex_24" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_veex_slot_3" value="Submit_Veex_24" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<select name="veex_25" id="veex_25" class="arr"></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_veex_slot_3" value="Submit_Veex_25" class="button button1">Submit</button></td>
+
+				  </tr>
+				  
+	
+			 </tbody>
+			 </table>
+					</div>
+				</div>	
+			</div>
+			
+			
+		<div id="Polatis" class="type_tabs" style="display:none">
+		  <div id ="row" class="row">
+		  
+		  
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="PolatisSlot_1" class="polatis_table">
+			<thead>
+			  <tr>
+				<th colspan="2" style="background-color:#3f4fd5; font-size:120%;"><a href="//20.0.3.21" target="_blank">Connections: PolatisOXC</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_0" id="polatis_0" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_0" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_1" id="polatis_1" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_1" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_2" id="polatis_2" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_2" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_3" id="polatis_3" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_3" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_4" id="polatis_4" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_4" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_5" id="polatis_5" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_5" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_6" id="polatis_6" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_6" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_7" id="polatis_7" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_7" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_8" id="polatis_8" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_8" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_9" id="polatis_9" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_9" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_10" id="polatis_10" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_10" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_11" id="polatis_11" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_11" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_12" id="polatis_12" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_12" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_13" id="polatis_13" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_13" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_14" id="polatis_14" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_14" class="button button1">Submit</button></td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<select name="polatis_14" id="polatis_14" class="arr" autofocus></select>
+					<br>
+					<input type="text" size="7" class="owner">
+					<br>
+					<button name="Submit_Polatis" value="Submit_15" class="button button1">Submit</button></td>
+				  </tr>
+				  
+	
+			 </tbody>
+			 </table>
+					</div>
+					
+		</div>
+		</div>
+        </form>
+			
+		<!--script type="text/javascript" src="device_script.js"-->	
+		
+		<script type="text/javascript">
+		
+		//var elmts = ["Select Name","Haim","Yoni","Dima","Shilo"]
+		var elmts = ["Select Name","Haim","Yoni","Dima","Shilo","Or Yeger","Or Cohen", "Kosta", "Sraya", "NG-SOFT"]
+		//var selections = document.getElementsByClassName ("arr");
+		//var selections = document.getElementById("row").querySelectorAll(".arr");
+		//var selections = document.getElementById("myTable_6").querySelectorAll(".arr");
+		var selections = document.querySelectorAll(".arr"); //choose all attributes with class arr
+		//console.log(selections);
+		
+		// Main function for add names to selection list 
+		
+		for (let sel of selections)
+		{
+			for (let i = 0; i < elmts.length; i++) {
+				let optn = elmts[i];
+				let el = document.createElement("OPTION");
+				el.textContent = optn;
+				el.value = optn;
+				if (optn == 'Select Name'){
+					el.setAttribute("hidden", "enabled");
+					el.value = "None";}
+					//el.setAttribute("selected", "disabled");}
+				sel.appendChild(el);
+				//sel.getElementsByClassName("arr").options[1].disabled = true;	
+				//console.log(sel);
+				}	
+			}
+		
+		//function for select and block specific tab
+		function openCategory(evt, CatName) {
+		  var i;
+		  var x = document.getElementsByClassName("type_tabs");
+		  for (i = 0; i < x.length; i++) {
+			x[i].style.display = "none";  
+		  }
+		  
+		  tablinks = document.getElementsByClassName("tablinks");
+          for (i = 0; i < tablinks.length; i++) {
+          tablinks[i].className = tablinks[i].className.replace(" active", "");
+          }
+		  document.getElementById(CatName).style.display = "block";  
+		  evt.currentTarget.className += " active";
+		}
+		
+		//Handling a way to retrieve Json data from the flask server
+	
+		//console.log(json_test)	
+		//console.log({{json_test | tojson | safe}})
+		var json_data = {{json_test | tojson | safe}}
+		
+		var json_data_parse = JSON.parse(json_data);
+		console.log(json_data_parse);
+		
+		//let json_devices = json_data_parse["Devices"]
+		let json_devices = Object.values(json_data_parse)[0]
+		console.log(json_devices);
+		let device_type = Object.keys(json_devices)
+		
+		//let json_viavi = json_data_parse["Viavi"]
+		let json_viavi = Object.values(json_data_parse)[1]
+		console.log(json_viavi);
+		let slots_viavi_num = Object.keys(json_viavi)
+		
+		//let json_veex = json_data_parse["Veex"]
+		let json_veex = Object.values(json_data_parse)[2]
+		console.log(json_veex);
+		let slots_veex_num = Object.keys(json_veex)
+		
+		//let json_polatis = json_data_parse["Polatis"]
+		let json_polatis = Object.values(json_data_parse)[3]
+		console.log(json_polatis);
+		let ports_polatis_num = Object.keys(json_polatis)
+		
+		//Cli_timestamp
+		let json_Cli_timestamp = Object.values(json_data_parse)[4]
+		let HumanTime = new Date(json_Cli_timestamp*1000).toLocaleString("nl-BE") // get time in the EU format : 3/5/2022 11:17:05, for American format just use 'en-US' as parameter instead
+		console.log(HumanTime);
+		document.getElementById("UnixtimeCli").innerHTML = HumanTime;
+		
+		
+		// Put devices data in the html appropriate tables
+		var d_tables = document.querySelectorAll(".devices_table"); //choose all attributes with class devices_table
+		
+		//all devices tables ports in loop
+		for (let [index_t, t] of d_tables.entries()){
+			var d_type = t.getElementsByClassName('devices_port_json');
+			for (let i = 0; i < d_type.length; i++) {
+				var key_ip = Object.values(json_devices)[index_t]["Box_List"][i]["Device_IP"];			
+				d_type[i].innerHTML = key_ip;
+				d_type[i].setAttribute("href", '//' + key_ip);
+				//console.log(Object.keys(viavi_sl_2));
+				}
+		}
+		
+		//all devices tables names in loop
+		for (let [index_t, t] of d_tables.entries()){
+			var d_names = t.getElementsByClassName("owner");
+			  for (i = 0; i < d_names.length; i++) {
+				d_names[i].value = Object.values(json_devices)[index_t]["Box_List"][i]["Owner"];					
+				//console.log(Object.values(viavi_sl_2));
+			  }
+		} 
+		
+		//all devices tables Cli Host in loop
+		for (let [index_t, t] of d_tables.entries()){
+			var d_cli_host = t.getElementsByClassName("cli_host");
+			  for (i = 0; i < d_cli_host.length; i++) {
+				d_cli_host[i].value = Object.values(json_devices)[index_t]["Box_List"][i]["Device_type"];	
+				d_cli_host[i].innerHTML = Object.values(json_devices)[index_t]["Box_List"][i]["Device_type"];
+			  }
+		} 
+		
+		//all devices tables Cli Port in loop
+		for (let [index_t, t] of d_tables.entries()){
+			var d_cli_port = t.getElementsByClassName("cli_port");
+			  for (i = 0; i < d_cli_port.length; i++) {
+				d_cli_port[i].value = Object.values(json_devices)[index_t]["Box_List"][i]["Cli_Port"];
+				d_cli_port[i].innerHTML = Object.values(json_devices)[index_t]["Box_List"][i]["Cli_Port"];					
+			  }
+		} 
+		
+		
+		// Put viavi data in the html appropriate tables
+		var v_tables = document.querySelectorAll(".viavi_table"); //choose all attributes with class viavi_table
+		//var tables = document.getElementsByClassName('viavi_table');
+		
+		//all viavi tables ports in loop
+		for (let [index_t, t] of v_tables.entries()){
+			var v_port = t.getElementsByClassName('viavi_port_json');
+			for (let i = 0; i < v_port.length; i++) { 
+				v_port[i].innerHTML = Object.values(json_viavi)[index_t]["Slot_List"][i]["Port"];
+				//console.log(Object.keys(viavi_sl_2));
+				}
+		}
+		
+		//all viavi tables names in loop
+		for (let [index_t, t] of v_tables.entries()){
+			var v_names = t.getElementsByClassName("owner");
+			  for (i = 0; i < v_names.length; i++) {
+				v_names[i].value = Object.values(json_viavi)[index_t]["Slot_List"][i]["Owner"];
+				//console.log(Object.values(viavi_sl_2));
+			  }
+		} 
+		
+		// Put veex data in the html appropriate tables
+		var vx_tables = document.querySelectorAll(".veex_table"); //choose all attributes with class viavi_table
+		//var tables = document.getElementsByClassName('veex_table');
+		
+		//all veex tables ports in loop
+		for (let [index_t, t] of vx_tables.entries()){
+			var vx_port = t.getElementsByClassName('veex_port_json');
+			for (let i = 0; i < vx_port.length; i++) { 
+				vx_port[i].innerHTML = Object.values(json_veex)[index_t]["Slot_List"][i]["Port"];
+				//console.log(Object.keys(viavi_sl_2));
+				}
+		}
+		
+		//all veex tables names in loop
+		for (let [index_t, t] of vx_tables.entries()){
+			var vx_names = t.getElementsByClassName("owner");
+			  for (i = 0; i < vx_names.length; i++) {
+				vx_names[i].value = Object.values(json_veex)[index_t]["Slot_List"][i]["Owner"];
+				//console.log(Object.values(viavi_sl_2));
+			  }
+		} 
+		
+		
+		// Put polatis data in the html appropriate tables
+		var p_tables = document.querySelectorAll(".polatis_table"); //choose all attributes with class polatis_table
+		
+		//all polatis tables ports in loop
+		for (let [index_t, t] of p_tables.entries()){
+			var p_port = t.getElementsByClassName('polatis_port_json');
+			for (let i = 0; i < p_port.length; i++) {
+				p_port[i].innerHTML = Object.values(json_polatis)[index_t]["Port_List"][i]["Port"];
+				//console.log(Object.keys(viavi_sl_2));
+				}
+		}
+		
+		//all polatis tables names in loop
+		for (let [index_t, t] of p_tables.entries()){
+			var p_names = t.getElementsByClassName("owner");
+			  for (i = 0; i < p_names.length; i++) {
+				p_names[i].value = Object.values(json_polatis)[index_t]["Port_List"][i]["Owner"];
+				//console.log(Object.values(viavi_sl_2));
+			  }
+		} 
+		
+		// function that performing the progress bar to visible until the end of the action while clicking the mapping_cli button 
+		function Cli_mapping_js() {
+			let progress_bar = document.getElementById("CliInProgress");
+			progress_bar.style.visibility = 'visible';
+			let Cli_time_text = document.getElementById("CliTimeStamp");
+			Cli_time_text.style.visibility = 'hidden'; //hide the text of updating cli in date for the moment where the function activated
+			
+		}
+		
+		
+		//function for add row - NOT for use now
+		function myFunction_add_row() {
+				  var table = document.getElementById("myTable_1");
+				  var row = table.insertRow(-1);
+				  var cell1 = row.insertCell(0);
+				  var cell2 = row.insertCell(1);
+				  cell1.innerHTML = "NEW CELL1";
+				  cell2.innerHTML = "NEW CELL2";
+				}
+			
+		
+		</script>
+		
+		
+    
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  try {
+    var parsed = {{ json_test | tojson | safe }};
+    var data = JSON.parse(parsed);
+
+    // owners list
+    var owners = new Set();
+    (data.Devices||[]).forEach(g => (g.Box_List||[]).forEach(b => { if (b.Owner) owners.add(b.Owner); }));
+    (data.Viavi||[]).forEach(s => (s.Slot_List||[]).forEach(b => { if (b.Owner) owners.add(b.Owner); }));
+    (data.Veex||[]).forEach(s => (s.Slot_List||[]).forEach(b => { if (b.Owner) owners.add(b.Owner); }));
+    (data.Polatis||[]).forEach(p => (p.Port_List||[]).forEach(b => { if (b.Owner) owners.add(b.Owner); }));
+    var ownerOptions = Array.from(owners).sort();
+
+    function buildOwnerSelect(nameAttr, current){
+      var sel = document.createElement('select');
+      sel.className = 'arr';
+      sel.name = nameAttr;
+      sel.innerHTML = '<option value="">— Select —</option>' + ownerOptions.map(o => `<option${o===current?' selected':''}>${o}</option>`).join('');
+      return sel;
+    }
+
+    // Devices: dynamic rows per group, idx = i (no modulo on backend)
+    var deviceSubmitNames = ['Submit_2000M','Submit_2000ADS','Submit_1000TE','Submit_2000T','Submit_4000T','Submit_4000M','Submit_4000G'];
+    (data.Devices||[]).forEach(function(group, gi){
+      var table = document.getElementById('myTable_'+gi);
+      if (!table) return;
+      var tbody = table.querySelector('tbody');
+      if (!tbody) return;
+      tbody.innerHTML = '';
+      (group.Box_List||[]).forEach(function(item, i){
+        var tr = document.createElement('tr');
+        var td1 = document.createElement('td');
+        var a = document.createElement('a');
+        a.className = 'devices_port_json';
+        a.target = '_blank';
+        a.textContent = item.Device_IP || '';
+        a.href = item.Device_IP ? `http://${item.Device_IP}` : '#';
+        td1.appendChild(a);
+        td1.appendChild(document.createElement('br'));
+        td1.appendChild(document.createElement('br'));
+        var lab = document.createElement('label');
+        lab.className = 'cli_host';
+        td1.appendChild(lab);
+
+        var td2 = document.createElement('td');
+        var sel = buildOwnerSelect('name_'+i, item.Owner||'');
+        td2.appendChild(sel);
+        td2.appendChild(document.createElement('br'));
+        var inp = document.createElement('input');
+        inp.type = 'text'; inp.size = 7; inp.className = 'owner'; inp.value = item.Owner||'';
+        td2.appendChild(inp);
+        var btn = document.createElement('button');
+        btn.className = 'button button1';
+        btn.name = deviceSubmitNames[gi] || 'Submit_2000M';
+        btn.value = 'Submit_'+i;
+        btn.textContent = 'Submit';
+        td2.appendChild(btn);
+
+        tr.appendChild(td1); tr.appendChild(td2);
+        tbody.appendChild(tr);
+      });
+    });
+
+    // Viavi/Veex/Polatis left unchanged indexing (still compatible with your backend)
+    (data.Viavi||[]).forEach(function(slot, sj){
+      var slotNum = 2 + sj;
+      var table = document.getElementById('ViaviSlot_'+slotNum);
+      if (!table) return;
+      var tbody = table.querySelector('tbody'); if (!tbody) return;
+      tbody.innerHTML = '';
+      (slot.Slot_List||[]).forEach(function(item, i){
+        var tr = document.createElement('tr');
+        var td1 = document.createElement('td');
+        var p = document.createElement('p'); p.className = 'viavi_port_json'; p.textContent = item.Port || '';
+        td1.appendChild(p);
+        var td2 = document.createElement('td');
+        var idx = Number(String(slotNum)+String(i)); // backend still uses %10 for Viavi
+        var sel = buildOwnerSelect('viavi_'+idx, item.Owner||'');
+        td2.appendChild(sel);
+        td2.appendChild(document.createElement('br'));
+        var inp = document.createElement('input'); inp.type='text'; inp.size=7; inp.className='owner'; inp.value=item.Owner||'';
+        td2.appendChild(inp);
+        var btn = document.createElement('button'); btn.className='button button1'; btn.name='Submit_slot_'+slotNum; btn.value='Submit_Viavi_'+idx; btn.textContent='Submit';
+        td2.appendChild(btn);
+        tr.appendChild(td1); tr.appendChild(td2);
+        tbody.appendChild(tr);
+      });
+    });
+
+    (data.Veex||[]).forEach(function(slot){
+      var table = document.getElementById('VeexSlot_2'); if (!table) return;
+      var tbody = table.querySelector('tbody'); if (!tbody) return;
+      tbody.innerHTML = '';
+      var slotNum = 3;
+      (slot.Slot_List||[]).forEach(function(item, i){
+        var tr = document.createElement('tr');
+        var td1 = document.createElement('td');
+        var p = document.createElement('p'); p.className = 'veex_port_json'; p.textContent = item.Port || '';
+        td1.appendChild(p);
+        var td2 = document.createElement('td');
+        var idx = Number(String(slotNum)+String(i)); // backend still expects %10 path
+        var sel = buildOwnerSelect('veex_'+idx, item.Owner||'');
+        td2.appendChild(sel);
+        td2.appendChild(document.createElement('br'));
+        var inp = document.createElement('input'); inp.type='text'; inp.size=7; inp.className='owner'; inp.value=item.Owner||'';
+        td2.appendChild(inp);
+        var btn = document.createElement('button'); btn.className='button button1'; btn.name='Submit_veex_slot_3'; btn.value='Submit_Veex_'+idx; btn.textContent='Submit';
+        td2.appendChild(btn);
+        tr.appendChild(td1); tr.appendChild(td2);
+        tbody.appendChild(tr);
+      });
+    });
+
+    (data.Polatis||[]).forEach(function(pol){
+      var table = document.getElementById('PolatisSlot_1'); if (!table) return;
+      var tbody = table.querySelector('tbody'); if (!tbody) return;
+      tbody.innerHTML = '';
+      (pol.Port_List||[]).forEach(function(item, i){
+        var tr = document.createElement('tr');
+        var td1 = document.createElement('td');
+        var p = document.createElement('p'); p.className = 'polatis_port_json'; p.textContent = item.Port || '';
+        td1.appendChild(p);
+        var td2 = document.createElement('td');
+        var sel = buildOwnerSelect('polatis_'+i, item.Owner||'');
+        td2.appendChild(sel);
+        td2.appendChild(document.createElement('br'));
+        var inp = document.createElement('input'); inp.type='text'; inp.size=7; inp.className='owner'; inp.value=item.Owner||'';
+        td2.appendChild(inp);
+        var btn = document.createElement('button'); btn.className='button button1'; btn.name='Submit_Polatis'; btn.value='Submit_'+i; btn.textContent='Submit';
+        td2.appendChild(btn);
+        tr.appendChild(td1); tr.appendChild(td2);
+        tbody.appendChild(tr);
+      });
+    });
+  } catch(e){ console.error('Dynamic build error', e); }
+});
+</script>
+
+</body>
+</html>
+
+
+    
+

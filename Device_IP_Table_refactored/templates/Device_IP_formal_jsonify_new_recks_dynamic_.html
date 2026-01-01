@@ -1,0 +1,2088 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Formal Alpha Devices</title> 
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel= "stylesheet"  href= "/static/style.css" />  <!-- link to css file including all styling of current html--> 
+
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+.row {
+  display: flex;
+  margin-left:-5px;
+  margin-right:-5px;
+}
+  
+.column {
+  flex: 50%;
+  width: 50%;
+  padding: 5px;
+}
+
+
+/* Clearfix (clear floats) */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.polatis_table{
+  width: 25%;
+	}
+	
+.veex_table{
+  width: 25%;
+	}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  border: 1px solid #ddd;
+  //color: red;
+}
+
+th, td {
+  padding: 8px;
+  text-align: center;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+ 
+}
+
+th {
+	color: #123490;
+
+}
+
+tr:nth-child(even) {
+  background-color: #d3d3d3;
+}
+
+tr:nth-child(odd) {
+  background-color: #ababab;
+}
+
+.Pl_Device_name {
+  background-color:#123456; 
+  font-size:160%; 
+  color: #accf45;
+}
+
+.owner {
+  background-color: orange;  
+  border-radius: 10px;
+  font-size: 20px;
+  padding: 8px; 
+  margin: 5px;  
+  font-weight: bold;
+  color: black;
+  text-align: center;
+  //border: none;
+  //text-decoration: none;
+  //display: inline-block;
+  //cursor: pointer;
+}
+
+.cli_host {
+		font-size: 18px;
+		text-align: center;
+		font-weight: bold;
+		color: purple;
+}
+
+.cli_port {
+		font-size: 15px;
+		text-align: center;
+		font-weight: bold;
+		color: purple;
+}
+
+
+/* Style the tab */
+.tab {
+  overflow: hidden;
+  border: 1px #ccc;
+  background-color: #efefef;
+  width: 125%;
+}
+
+/* Style the buttons inside the tab */
+.tab button {
+  background-color: inherit;
+  float: left;
+  border: 1px solid #ccc;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+  font-size: 18px;
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+  background-color: #ddd;
+}
+
+/* Create an active/current tablink class */
+.tab button.active {
+  background-color: #abc;
+}
+
+</style>
+
+
+</head>
+
+    <body>
+
+	<div id="logo">
+	<h1 style= "font-size: 40px; color:black; width: 100%" ALIGN=CENTER> <img src="https://www.packetlight.com/images/logo-packetlight.svg?3" alt="Packetlight logo" ALIGN=LEFT width="200" height="80"> PL Alpha devices IP</h1>
+	<br>
+	<!--img src="https://www.packetlight.com/images/logo-packetlight.svg?3" width="200" height="80"-->
+	</div>
+	
+		<!--div class="tab">
+		  <button class="tablinks active" onclick="openCategory(event, 'Devices')">Devices</button>
+		  <button class="tablinks" onclick="openCategory(event, 'Generator_viavi')">Viavi</button>
+		  <button class="tablinks" onclick="openCategory(event, 'Generator_veex')">Veex</button>
+		  <button class="tablinks" onclick="openCategory(event, 'Polatis')">Polatis</button>
+		</div-->	
+
+		<!--h1 style="background-color:powderblue; color:black; width: 50%;" ALIGN=CENTER>PL Devices IP table</h1-->
+		<!--<p style="color:blue;font-size:120%;"> Click on connect for connecting specific fiber or remove for cutting fiber</p>-->			
+		<form action="/alpha" method = "GET">
+			
+			<div id ="Devices" class="type_tabs" style="display:block">
+			
+			<div class="row">
+			<div class="column">
+			<!--h2 style="background-color:powderblue; color:blue; text-align:center;" >PL-2000M</h2-->
+
+			<table class="devices_table">
+			  <tr>
+			  <th colspan="2" class="Pl_Device_name">RECK 1
+			  <!-- <img src="https://www.packetlight.com/images/Products/thumbs/thumb_PL-2000M_Front_View.jpg" alt="Packetlight logo" width="350" height="63"> -->
+			  </th> 
+			  <!--img src="http:\\localhost\C\GitLab_new\automation\pyscripts\Tests\Shilo\Device_IP_Table\templates\PL-2000M_Front_View.jpg" width="835" height="150" style="display: block; margin-left: auto; margin-right: auto;"-->
+			  </tr>
+			 
+			  <tr>
+				<th>Device IP</th>
+				<th>Owner</th>
+				<!--th>Comments</th-->
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>	
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>
+				 
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				
+			
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	 
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			 <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			</table>
+			
+			</div>
+		
+		
+			<div class="column">
+			<!--h2 style="background-color:powderblue; color:blue; text-align:center;">PL-2000ADS</h2-->
+
+			<table class="devices_table">
+			  <tr>
+			  <th colspan="2" class="Pl_Device_name">RECK 2
+			  <!-- <img src="https://www.packetlight.com/images/Products/thumbs/thumb_pl2000ads_front_view.jpg" alt="Packetlight logo" width="350" height="63"> -->
+			  </th>
+			  </tr>
+			 
+			  <tr>
+				<th>Device IP</th>
+				<th>Owner</th>
+				<!--th>Comments</th-->
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			</table>
+			
+			</div>
+		
+		
+			<div class="column" style="display:none">
+		
+		<table class="devices_table">
+			  <tr>
+			  <th colspan="2" class="Pl_Device_name">RECK 0
+			  <!-- <img src="https://www.packetlight.com/images/Products/thumbs/thumb_PL-1000TE_Front_View.jpg" alt="Packetlight logo" width="350" height="63"> -->
+			  </th>
+			  </tr>
+			 
+			  <tr>
+				<th>Device IP</th>
+				<th>Owner</th>
+			
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<input type="text" size="7" class="owner">
+				</td>	
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>
+				<input type="text" size="7" class="owner">
+				</td>
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<input type="text" size="7" class="owner">
+				</td>
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<input type="text" size="7" class="owner">
+				</td>
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<input type="text" size="7" class="owner">
+				</td>
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<input type="text" size="7" class="owner">
+				</td>
+			  </tr>
+			  
+			  <tr>
+				<td><p class="devices_port_json"></p>
+				<label class="cli_host"></label> </td>
+				<td>	
+				<input type="text" size="7" class="owner">
+				</td>
+			  </tr>
+			  
+			</table>
+			
+			</div>
+			
+			
+			<div class="column">
+		
+			<table class="devices_table">
+			  <tr>
+			  <th colspan="2" class="Pl_Device_name">RECK 3
+			  <!-- <img src="https://www.packetlight.com/images/Products/thumbs/thumb_PL-2000T_Front_View.jpg" alt="Packetlight logo" width="350" height="63"> -->
+			  </th>
+			  </tr>
+			 
+				  <tr>
+					<th>Device IP</th>
+					<th>Owner</th>
+					<!--th>Comments</th-->
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				   <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				</table>
+			
+			
+			</div>
+		
+			
+			<div class="column">
+			
+			<!--h2 style="background-color:powderblue; color:blue; text-align:center;">PL-2000T</h2-->
+			
+			<table class="devices_table">
+			  <tr>
+			  <th colspan="2" class="Pl_Device_name">RECK 4
+			  <!-- <img src="https://www.packetlight.com/images/Products/thumbs/thumb_PL-4000T_Front_View.jpg" alt="Packetlight logo" width="350" height="63"> -->
+			  </th>
+			  </tr>
+			 
+			  <tr>
+				<th>Device IP</th>
+				<th>Owner</th>
+				<!--th>Comments</th-->
+			  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  
+				</table>
+			
+			
+			</div>
+		
+			
+			<div class="column">
+			
+			<!--h2 style="background-color:powderblue; color:blue; text-align:center;">PL-2000T</h2-->
+			
+			<table class="devices_table">
+			  <tr>
+			  <th colspan="2" class="Pl_Device_name">RECK 5
+			  <!-- <img src="https://www.packetlight.com/images/Products/PL-4000M_Front_View.jpg" alt="Packetlight logo" width="350" height="63"> -->
+			  </th>
+			  </tr>
+			 
+			  <tr>
+				<th>Device IP</th>
+				<th>Owner</th>
+				<!--th>Comments</th-->
+			  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				 
+				 <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				 </tr>
+				  
+				</table>
+			
+			
+			</div>
+			
+			<div class="column">
+			
+			<!--h2 style="background-color:powderblue; color:blue; text-align:center;">PL-2000T</h2-->
+			
+			<table class="devices_table">
+			  <tr>
+			  <th colspan="2" class="Pl_Device_name">RECK 6
+			  <!-- <img src="https://www.packetlight.com/images/Products/PL-4000G_Front_View.jpg" alt="Packetlight logo" width="350" height="63"> -->
+			  </th>
+			  </tr>
+			 
+			  <tr>
+				<th>Device IP</th>
+				<th>Owner</th>
+				<!--th>Comments</th-->
+			  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="devices_port_json"></p>
+					<label class="cli_host"></label> </td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  
+				</table>
+			
+			
+			</div>
+			
+			</div>
+		
+		</div>
+        
+		<div id="Generator_viavi" class="type_tabs" style="display:none">
+		  <div id ="row" class="row"">
+		  
+		  
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_2" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" class="Pl_Device_name">Slot 2</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					</td>
+
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="viavi_names_json" class="owner">
+					</td>
+				  </tr>
+				  
+	
+			 </tbody>
+			 </table>
+					</div>
+					
+					
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_3" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" class="Pl_Device_name">Slot 3</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+	
+			 </tbody>
+			 </table>
+					</div>
+					
+					
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_4" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" class="Pl_Device_name">Slot 4</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+	
+			</tbody>
+			</table>
+			</div>
+					
+			
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_5" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" class="Pl_Device_name">Slot 5</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+	
+			</tbody>
+			</table>
+			</div>			
+			
+
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_6" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" class="Pl_Device_name">Slot 6</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+	
+			</tbody>
+			</table>
+			</div>
+
+			
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="ViaviSlot_7" class="viavi_table">
+			<thead>
+			  <tr>
+				<th colspan="2" class="Pl_Device_name">Slot 7</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="viavi_port_json"></p></td>
+					<td>
+					<input type="text" size="7" name="names_get_json_0" class="owner">
+					</td>
+				  </tr>
+				  
+	
+			</tbody>
+			</table>
+			</div>
+					
+				</div>
+			</div>
+		
+		<div id="Generator_veex" class="type_tabs" style="display:none">
+		  <div id ="row" class="row">
+		  
+		  
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="VeexSlot_2" class="veex_table">
+			<thead>
+			  <tr>
+				<th colspan="2" class="Pl_Device_name">Slot 3</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				   </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				   </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				   </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				   </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				   </tr>
+				  
+				  <tr>
+					<td><p class="veex_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				   </tr>
+				  
+	
+			 </tbody>
+			 </table>
+					</div>
+				</div>	
+			</div>
+			
+
+		<div id="Polatis" class="type_tabs" style="display:none">
+		  <div id ="row" class="row"">
+		  
+		  
+			<div class="column">
+			
+			<!--button type="button" class="button button1" onclick="myFunction_add_row()">Add new device</button-->
+			
+			<table id="PolatisSlot_1" class="polatis_table">
+			<thead>
+			  <tr>
+				<th colspan="2" class="Pl_Device_name">Connections: PolatisOXC</th>
+			  </tr>
+			 
+			  <tr>
+				<th>Port</th>
+				<th>Owner</th>
+			  </tr>
+			</thead>
+			  
+			  <tbody>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+				  <tr>
+					<td><p class="polatis_port_json"></p></td>
+					<td>	
+					<input type="text" size="7" class="owner">
+					</td>
+				  </tr>
+				  
+		
+		
+		</tbody>
+			 </table>
+					</div>
+					
+		</div>
+		</div>
+		
+		<p id="username" style= "font-size: 30px; color:red; width: 100%"></p>
+		<p id="shaul" style= "font-size: 30px; color:red; width: 100%"></p>
+        </form>
+			
+			
+	<script>
+	
+
+	//function for select and block specific tab
+		function openCategory(evt, CatName) {
+		  var i;
+		  var x = document.getElementsByClassName("type_tabs");
+		  for (i = 0; i < x.length; i++) {
+			x[i].style.display = "none";  
+		  }
+		  
+		  tablinks = document.getElementsByClassName("tablinks");
+          for (i = 0; i < tablinks.length; i++) {
+          tablinks[i].className = tablinks[i].className.replace(" active", "");
+          }
+		  document.getElementById(CatName).style.display = "block";  
+		  evt.currentTarget.className += " active";
+		}
+		
+		
+	//function for refresh html page every x ms
+		function timedRefresh(timeoutPeriod) {
+			setTimeout("location.reload(true);",timeoutPeriod);
+		}																																																								
+		window.onload = timedRefresh(120000);
+	
+	
+	//Handling a way to retrieve Json data from the flask server
+	
+		//console.log(json_test)	
+		//console.log({{json_test | tojson | safe}})
+		var json_data = {{json_test | tojson | safe}}
+		
+		var json_data_parse = JSON.parse(json_data);
+		//console.log(json_data_parse);
+		
+		//let json_devices = json_data_parse["Devices"]
+		let json_devices = Object.values(json_data_parse)[0]
+		console.log(json_devices);
+		let device_type = Object.keys(json_devices)
+		
+		//let json_viavi = json_data_parse["Viavi"]
+		let json_viavi = Object.values(json_data_parse)[1]
+		console.log(json_viavi);
+		let slots_viavi_num = Object.keys(json_viavi)
+		
+		//let json_veex = json_data_parse["Veex"]
+		let json_veex = Object.values(json_data_parse)[2]
+		console.log(json_veex);
+		let slots_veex_num = Object.keys(json_veex)
+		
+		//let json_polatis = json_data_parse["Polatis"]
+		let json_polatis = Object.values(json_data_parse)[3]
+		console.log(json_polatis);
+		let ports_polatis_num = Object.keys(json_polatis)
+		
+		
+		// Put devices data in the html appropriate tables
+		var d_tables = document.querySelectorAll(".devices_table"); //choose all attributes with class devices_table
+		
+		//all devices tables ports in loop
+		for (let [index_t, t] of d_tables.entries()){
+			var d_type = t.getElementsByClassName('devices_port_json');
+			for (let i = 0; i < d_type.length; i++) {
+				var key_ip = Object.values(json_devices)[index_t]["Box_List"][i]["Device_IP"];			
+				d_type[i].innerHTML = key_ip;
+				d_type[i].setAttribute("href", '//' + key_ip);
+				//console.log(Object.keys(viavi_sl_2));
+				}
+		}
+		
+		//all devices tables names in loop
+		for (let [index_t, t] of d_tables.entries()){
+			var d_names = t.getElementsByClassName("owner");
+			  for (i = 0; i < d_names.length; i++) {
+				d_names[i].value = Object.values(json_devices)[index_t]["Box_List"][i]["Owner"];					
+				//console.log(Object.values(viavi_sl_2));
+			  }
+		} 
+		
+		//all devices tables Cli Host in loop
+		for (let [index_t, t] of d_tables.entries()){
+			var d_cli_host = t.getElementsByClassName("cli_host");
+			  for (i = 0; i < d_cli_host.length; i++) {
+				d_cli_host[i].innerHTML = Object.values(json_devices)[index_t]["Box_List"][i]["Device_type"];					
+			  }
+		} 
+		
+		//all devices tables Cli Port in loop
+		for (let [index_t, t] of d_tables.entries()){
+			var d_cli_port = t.getElementsByClassName("cli_port");
+			  for (i = 0; i < d_cli_port.length; i++) {
+				d_cli_port[i].innerHTML = Object.values(json_devices)[index_t]["Box_List"][i]["Cli_Port"];					
+			  }
+		} 
+		
+		// Put viavi data in the html appropriate tables
+		var v_tables = document.querySelectorAll(".viavi_table"); //choose all attributes with class viavi_table
+		//var tables = document.getElementsByClassName('viavi_table');
+		
+		//all viavi tables ports in loop
+		for (let [index_t, t] of v_tables.entries()){
+			var v_port = t.getElementsByClassName('viavi_port_json');
+			for (let i = 0; i < v_port.length; i++) { 
+				v_port[i].innerHTML = Object.values(json_viavi)[index_t]["Slot_List"][i]["Port"];
+				//console.log(Object.keys(viavi_sl_2));
+				}
+		}
+		
+		//all viavi tables names in loop
+		for (let [index_t, t] of v_tables.entries()){
+			var v_names = t.getElementsByClassName("owner");
+			  for (i = 0; i < v_names.length; i++) {
+				v_names[i].value = Object.values(json_viavi)[index_t]["Slot_List"][i]["Owner"];
+				//console.log(Object.values(viavi_sl_2));
+			  }
+		} 
+		
+		// Put veex data in the html appropriate tables
+		var vx_tables = document.querySelectorAll(".veex_table"); //choose all attributes with class viavi_table
+		//var tables = document.getElementsByClassName('veex_table');
+		
+		//all veex tables ports in loop
+		for (let [index_t, t] of vx_tables.entries()){
+			var vx_port = t.getElementsByClassName('veex_port_json');
+			for (let i = 0; i < vx_port.length; i++) { 
+				vx_port[i].innerHTML = Object.values(json_veex)[index_t]["Slot_List"][i]["Port"];
+				//console.log(Object.keys(viavi_sl_2));
+				}
+		}
+		
+		//all viavi tables names in loop
+		for (let [index_t, t] of vx_tables.entries()){
+			var vx_names = t.getElementsByClassName("owner");
+			  for (i = 0; i < vx_names.length; i++) {
+				vx_names[i].value = Object.values(json_veex)[index_t]["Slot_List"][i]["Owner"];
+				//console.log(Object.values(viavi_sl_2));
+			  }
+		} 
+		
+		// Put polatis data in the html appropriate tables
+		var p_tables = document.querySelectorAll(".polatis_table"); //choose all attributes with class polatis_table
+		
+		//all polatis tables ports in loop
+		for (let [index_t, t] of p_tables.entries()){
+			var p_port = t.getElementsByClassName('polatis_port_json');
+			for (let i = 0; i < p_port.length; i++) {
+				p_port[i].innerHTML = Object.values(json_polatis)[index_t]["Port_List"][i]["Port"];
+				//console.log(Object.keys(viavi_sl_2));
+				}
+		}
+		
+		//all polatis tables names in loop
+		for (let [index_t, t] of p_tables.entries()){
+			var p_names = t.getElementsByClassName("owner");
+			  for (i = 0; i < p_names.length; i++) {
+				p_names[i].value = Object.values(json_polatis)[index_t]["Port_List"][i]["Owner"];
+				//console.log(Object.values(viavi_sl_2));
+			  }
+		} 
+		
+		
+		
+		
+		//console.log(Object.keys(json_viavi))
+		//viavi_array = Object.entries(json_viavi)
+		//console.log(viavi_array)
+		
+		/*
+		Object.entries(json_devices).forEach((entry) => {
+		  const [key, value] = entry;
+		  console.log(key,"---" ,  value);
+		  console.log(Object.values(value).length);
+		});
+		
+		Object.entries(json_viavi).forEach((entry) => {
+		  const [key, value] = entry;
+		  console.log(key,"---" ,  value);
+		  console.log(typeof key)
+		  console.log(typeof value);
+		});
+		
+		Object.entries(json_polatis).forEach((entry) => {
+		  const [key, value] = entry;
+		  console.log(key,"---" ,  value);
+		  console.log(typeof value);
+		});
+		
+		*/
+	</script>
+	
+    
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  try {
+    var parsed = {{ json_test | tojson | safe }};
+    var data = JSON.parse(parsed);
+
+    // owners list
+    var owners = new Set();
+    (data.Devices||[]).forEach(g => (g.Box_List||[]).forEach(b => { if (b.Owner) owners.add(b.Owner); }));
+    (data.Viavi||[]).forEach(s => (s.Slot_List||[]).forEach(b => { if (b.Owner) owners.add(b.Owner); }));
+    (data.Veex||[]).forEach(s => (s.Slot_List||[]).forEach(b => { if (b.Owner) owners.add(b.Owner); }));
+    (data.Polatis||[]).forEach(p => (p.Port_List||[]).forEach(b => { if (b.Owner) owners.add(b.Owner); }));
+    var ownerOptions = Array.from(owners).sort();
+
+    function buildOwnerSelect(nameAttr, current){
+      var sel = document.createElement('select');
+      sel.className = 'arr';
+      sel.name = nameAttr;
+      sel.innerHTML = '<option value="">— Select —</option>' + ownerOptions.map(o => `<option${o===current?' selected':''}>${o}</option>`).join('');
+      return sel;
+    }
+
+    // Devices: dynamic rows per group, idx = i (no modulo on backend)
+    var deviceSubmitNames = ['Submit_2000M','Submit_2000ADS','Submit_1000TE','Submit_2000T','Submit_4000T','Submit_4000M','Submit_4000G'];
+    (data.Devices||[]).forEach(function(group, gi){
+      var table = document.getElementById('myTable_'+gi);
+      if (!table) return;
+      var tbody = table.querySelector('tbody');
+      if (!tbody) return;
+      tbody.innerHTML = '';
+      (group.Box_List||[]).forEach(function(item, i){
+        var tr = document.createElement('tr');
+        var td1 = document.createElement('td');
+        var a = document.createElement('a');
+        a.className = 'devices_port_json';
+        a.target = '_blank';
+        a.textContent = item.Device_IP || '';
+        a.href = item.Device_IP ? `http://${item.Device_IP}` : '#';
+        td1.appendChild(a);
+        td1.appendChild(document.createElement('br'));
+        td1.appendChild(document.createElement('br'));
+        var lab = document.createElement('label');
+        lab.className = 'cli_host';
+        td1.appendChild(lab);
+
+        var td2 = document.createElement('td');
+        var sel = buildOwnerSelect('name_'+i, item.Owner||'');
+        td2.appendChild(sel);
+        td2.appendChild(document.createElement('br'));
+        var inp = document.createElement('input');
+        inp.type = 'text'; inp.size = 7; inp.className = 'owner'; inp.value = item.Owner||'';
+        td2.appendChild(inp);
+        var btn = document.createElement('button');
+        btn.className = 'button button1';
+        btn.name = deviceSubmitNames[gi] || 'Submit_2000M';
+        btn.value = 'Submit_'+i;
+        btn.textContent = 'Submit';
+        td2.appendChild(btn);
+
+        tr.appendChild(td1); tr.appendChild(td2);
+        tbody.appendChild(tr);
+      });
+    });
+
+    // Viavi/Veex/Polatis left unchanged indexing (still compatible with your backend)
+    (data.Viavi||[]).forEach(function(slot, sj){
+      var slotNum = 2 + sj;
+      var table = document.getElementById('ViaviSlot_'+slotNum);
+      if (!table) return;
+      var tbody = table.querySelector('tbody'); if (!tbody) return;
+      tbody.innerHTML = '';
+      (slot.Slot_List||[]).forEach(function(item, i){
+        var tr = document.createElement('tr');
+        var td1 = document.createElement('td');
+        var p = document.createElement('p'); p.className = 'viavi_port_json'; p.textContent = item.Port || '';
+        td1.appendChild(p);
+        var td2 = document.createElement('td');
+        var idx = Number(String(slotNum)+String(i)); // backend still uses %10 for Viavi
+        var sel = buildOwnerSelect('viavi_'+idx, item.Owner||'');
+        td2.appendChild(sel);
+        td2.appendChild(document.createElement('br'));
+        var inp = document.createElement('input'); inp.type='text'; inp.size=7; inp.className='owner'; inp.value=item.Owner||'';
+        td2.appendChild(inp);
+        var btn = document.createElement('button'); btn.className='button button1'; btn.name='Submit_slot_'+slotNum; btn.value='Submit_Viavi_'+idx; btn.textContent='Submit';
+        td2.appendChild(btn);
+        tr.appendChild(td1); tr.appendChild(td2);
+        tbody.appendChild(tr);
+      });
+    });
+
+    (data.Veex||[]).forEach(function(slot){
+      var table = document.getElementById('VeexSlot_2'); if (!table) return;
+      var tbody = table.querySelector('tbody'); if (!tbody) return;
+      tbody.innerHTML = '';
+      var slotNum = 3;
+      (slot.Slot_List||[]).forEach(function(item, i){
+        var tr = document.createElement('tr');
+        var td1 = document.createElement('td');
+        var p = document.createElement('p'); p.className = 'veex_port_json'; p.textContent = item.Port || '';
+        td1.appendChild(p);
+        var td2 = document.createElement('td');
+        var idx = Number(String(slotNum)+String(i)); // backend still expects %10 path
+        var sel = buildOwnerSelect('veex_'+idx, item.Owner||'');
+        td2.appendChild(sel);
+        td2.appendChild(document.createElement('br'));
+        var inp = document.createElement('input'); inp.type='text'; inp.size=7; inp.className='owner'; inp.value=item.Owner||'';
+        td2.appendChild(inp);
+        var btn = document.createElement('button'); btn.className='button button1'; btn.name='Submit_veex_slot_3'; btn.value='Submit_Veex_'+idx; btn.textContent='Submit';
+        td2.appendChild(btn);
+        tr.appendChild(td1); tr.appendChild(td2);
+        tbody.appendChild(tr);
+      });
+    });
+
+    (data.Polatis||[]).forEach(function(pol){
+      var table = document.getElementById('PolatisSlot_1'); if (!table) return;
+      var tbody = table.querySelector('tbody'); if (!tbody) return;
+      tbody.innerHTML = '';
+      (pol.Port_List||[]).forEach(function(item, i){
+        var tr = document.createElement('tr');
+        var td1 = document.createElement('td');
+        var p = document.createElement('p'); p.className = 'polatis_port_json'; p.textContent = item.Port || '';
+        td1.appendChild(p);
+        var td2 = document.createElement('td');
+        var sel = buildOwnerSelect('polatis_'+i, item.Owner||'');
+        td2.appendChild(sel);
+        td2.appendChild(document.createElement('br'));
+        var inp = document.createElement('input'); inp.type='text'; inp.size=7; inp.className='owner'; inp.value=item.Owner||'';
+        td2.appendChild(inp);
+        var btn = document.createElement('button'); btn.className='button button1'; btn.name='Submit_Polatis'; btn.value='Submit_'+i; btn.textContent='Submit';
+        td2.appendChild(btn);
+        tr.appendChild(td1); tr.appendChild(td2);
+        tbody.appendChild(tr);
+      });
+    });
+  } catch(e){ console.error('Dynamic build error', e); }
+});
+</script>
+
+</body>
+</html>
+
+
+    
+

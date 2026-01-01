@@ -1,0 +1,55 @@
+
+body {
+  font-family: Arial;
+  color: black;
+  /* bg image removed for performance */
+  //background-color: #cccccc;
+  margin: none;
+  width: 100%;
+  
+}
+
+  
+
+.split {
+  height: 100%;
+  
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  overflow-x: hidden;
+  padding-top: 20px;
+}
+
+
+.input {
+  width: 120%;
+  padding: 12px 18px;
+  margin: 8px 2px;
+  box-sizing: border-box;
+  color: red;
+}
+
+.button {
+  border: none;
+  color: white;
+  padding: 10px 24px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 12px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.button1 {background-color: #4CAF50;} /* Green */
+.button2 {background-color: #FF8605;} /* Red */
+.button3 {padding: 8px 20px;
+		background-color: #FFB805;} /* Orange */
+
+
+
+
+/* UX polish */
+table thead th { position: sticky; top: 0; background: #123456; color:#ffcf2a; }
+table tbody tr:hover { background: #f2f2f2; }

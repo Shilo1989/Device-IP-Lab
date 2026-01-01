@@ -1,0 +1,1020 @@
+{
+    "Devices": [
+        {
+            "Name": "RECK 1",
+            "Box_List": [
+                {
+                    "Device_IP": "172.16.20.11",
+                    "Owner": "Kosta",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.12",
+                    "Owner": "Dima",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.13",
+                    "Owner": "Yoni",
+                    "Device_type": "2000M",
+                    "Cli_Port": 2007
+                },
+                {
+                    "Device_IP": "172.16.20.14",
+                    "Owner": "Kosta",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.15",
+                    "Owner": "Shilo",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.16",
+                    "Owner": "Shilo",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.17",
+                    "Owner": "Kosta",
+                    "Device_type": "2000M",
+                    "Cli_Port": 2007
+                },
+                {
+                    "Device_IP": "172.16.20.18",
+                    "Owner": "Yoni",
+                    "Device_type": "2000M",
+                    "Cli_Port": 2012
+                },
+                {
+                    "Device_IP": "172.16.20.19",
+                    "Owner": "Yoni",
+                    "Device_type": "2000M",
+                    "Cli_Port": 2012
+                },
+                {
+                    "Device_IP": "172.16.20.20",
+                    "Owner": "Yoni",
+                    "Device_type": "4000T",
+                    "Cli_Port": 2012
+                },
+                {
+                    "Device_IP": "172.16.20.21",
+                    "Owner": "Yoni",
+                    "Device_type": "4000T",
+                    "Cli_Port": 2012
+                },
+                {
+                    "Device_IP": "172.16.20.22",
+                    "Owner": "Yoni",
+                    "Device_type": "4000T",
+                    "Cli_Port": 2012
+                },
+                {
+                    "Device_IP": "172.16.20.23",
+                    "Owner": "Yoni",
+                    "Device_type": "4000G",
+                    "Cli_Port": 2012
+                },
+                {
+                    "Device_IP": "172.16.20.24",
+                    "Owner": "Yoni",
+                    "Device_type": "4000G",
+                    "Cli_Port": 2012
+                },
+                {
+                    "Device_IP": "172.16.20.25",
+                    "Owner": "Yoni",
+                    "Device_type": "4000G",
+                    "Cli_Port": 2012
+                }
+            ]
+        },
+        {
+            "Name": "RECK 2",
+            "Box_List": [
+                {
+                    "Device_IP": "172.16.20.111",
+                    "Owner": "Kosta",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.112",
+                    "Owner": "Dima",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.113",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.114",
+                    "Owner": "Shilo",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.115",
+                    "Owner": "Yoni",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.116",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.117",
+                    "Owner": "Yoni",
+                    "Device_type": "1000TN",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.118",
+                    "Owner": "Yoni",
+                    "Device_type": "1000TN",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.119",
+                    "Owner": "Dima",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.120",
+                    "Owner": "Dima",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.121",
+                    "Owner": "Yoni",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.122",
+                    "Owner": "Yoni",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.123",
+                    "Owner": "Yoni",
+                    "Device_type": "4000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.124",
+                    "Owner": "Yoni",
+                    "Device_type": "4000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.124",
+                    "Owner": "Yoni",
+                    "Device_type": "4000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.125",
+                    "Owner": "Yoni",
+                    "Device_type": "2000GM",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.126",
+                    "Owner": "Yoni",
+                    "Device_type": "2000GM",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.127",
+                    "Owner": "Yoni",
+                    "Device_type": "2000GA",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.20.128",
+                    "Owner": "Yoni",
+                    "Device_type": "2000GA",
+                    "Cli_Port": "None"
+                }
+            ]
+        },
+        {
+            "Name": "RECK 0",
+            "Box_List": [
+                {
+                    "Device_IP": "172.16.30.11",
+                    "Owner": "Yoni",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.12",
+                    "Owner": "Yoni",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.13",
+                    "Owner": "Yoni",
+                    "Device_type": "1000IL",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.14",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.15",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.16",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.17",
+                    "Owner": "Yoni",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.18",
+                    "Owner": "Yoni",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.19",
+                    "Owner": "Yoni",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.20",
+                    "Owner": "Yoni",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.21",
+                    "Owner": "Yoni",
+                    "Device_type": "1000TE",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.22",
+                    "Owner": "Yoni",
+                    "Device_type": "1000TE",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.23",
+                    "Owner": "Yoni",
+                    "Device_type": "1000IL",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.24",
+                    "Owner": "Yoni",
+                    "Device_type": "",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.25",
+                    "Owner": "Yoni",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                }
+            ]
+        },
+        {
+            "Name": "RECK 3",
+            "Box_List": [
+                {
+                    "Device_IP": "172.16.30.11",
+                    "Owner": "Kosta",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.12",
+                    "Owner": "Dima",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.13",
+                    "Owner": "Yoni",
+                    "Device_type": "1000IL",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.14",
+                    "Owner": "Shilo",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.15",
+                    "Owner": "Shilo",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.16",
+                    "Owner": "Shilo",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.17",
+                    "Owner": "Kosta",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.18",
+                    "Owner": "Yoni",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.19",
+                    "Owner": "Shilo",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.20",
+                    "Owner": "Shilo",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.21",
+                    "Owner": "Yoni",
+                    "Device_type": "1000TE",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.22",
+                    "Owner": "Yoni",
+                    "Device_type": "1000TE",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.23",
+                    "Owner": "Yoni",
+                    "Device_type": "1000IL",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.24",
+                    "Owner": "Yoni",
+                    "Device_type": "",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.25",
+                    "Owner": "Yoni",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                }
+            ]
+        },
+        {
+            "Name": "RECK 4",
+            "Box_List": [
+                {
+                    "Device_IP": "172.16.30.111",
+                    "Owner": "Yoni",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.112",
+                    "Owner": "Yoni",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.113",
+                    "Owner": "Yoni",
+                    "Device_type": "1000IL",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.114",
+                    "Owner": "Yoni",
+                    "Device_type": "1000IL",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.115",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.116",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.117",
+                    "Owner": "Yoni",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.118",
+                    "Owner": "Yoni",
+                    "Device_type": "2000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.119",
+                    "Owner": "Yoni",
+                    "Device_type": "4000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.120",
+                    "Owner": "Yoni",
+                    "Device_type": "4000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.121",
+                    "Owner": "Yoni",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.122",
+                    "Owner": "Yoni",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.123",
+                    "Owner": "Yoni",
+                    "Device_type": "4000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.30.124",
+                    "Owner": "Yoni",
+                    "Device_type": "4000M",
+                    "Cli_Port": "None"
+                }
+            ]
+        },
+        {
+            "Name": "RECK 5",
+            "Box_List": [
+                {
+                    "Device_IP": "172.16.40.11",
+                    "Owner": "Shilo",
+                    "Device_type": "1000TN",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.12",
+                    "Owner": "Haim",
+                    "Device_type": "1000TN",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.13",
+                    "Owner": "Or Yeger",
+                    "Device_type": "2000AD",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.14",
+                    "Owner": "Shilo",
+                    "Device_type": "2000AD",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.15",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.16",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.17",
+                    "Owner": "Or Yeger",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.18",
+                    "Owner": "Or Yeger",
+                    "Device_type": "2000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.19",
+                    "Owner": "Or Yeger",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.20",
+                    "Owner": "Yoni",
+                    "Device_type": "2000ADS",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.21",
+                    "Owner": "Yoni",
+                    "Device_type": "4000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.22",
+                    "Owner": "Yoni",
+                    "Device_type": "4000M",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.23",
+                    "Owner": "Yoni",
+                    "Device_type": "None",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.24",
+                    "Owner": "Yoni",
+                    "Device_type": "1000TE",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.25",
+                    "Owner": "Yoni",
+                    "Device_type": "4000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.26",
+                    "Owner": "Yoni",
+                    "Device_type": "4000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.27",
+                    "Owner": "Yoni",
+                    "Device_type": "1000GRO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.28",
+                    "Owner": "Yoni",
+                    "Device_type": "1000GRO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.29",
+                    "Owner": "Yoni",
+                    "Device_type": "1000GIL",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.30",
+                    "Owner": "Yoni",
+                    "Device_type": "1000GIL",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.31",
+                    "Owner": "Yoni",
+                    "Device_type": "4000T",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.32",
+                    "Owner": "Yoni",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.33",
+                    "Owner": "Yoni",
+                    "Device_type": "PL-2000",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.34",
+                    "Owner": "Yoni",
+                    "Device_type": "1000IL",
+                    "Cli_Port": "None"
+                }
+            ]
+        },
+        {
+            "Name": "RECK 6",
+            "Box_List": [
+                {
+                    "Device_IP": "172.16.40.111",
+                    "Owner": "Shilo",
+                    "Device_type": "2000AD",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.112",
+                    "Owner": "Dima",
+                    "Device_type": "2000AD",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.113",
+                    "Owner": "Kosta",
+                    "Device_type": "1000IL",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.114",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.115",
+                    "Owner": "Yoni",
+                    "Device_type": "None",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.116",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.117",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.118",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.119",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.120",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.121",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.122",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.123",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.124",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.125",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.126",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.127",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.131",
+                    "Owner": "Yoni",
+                    "Device_type": "1000RO",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.132",
+                    "Owner": "Yoni",
+                    "Device_type": "1000D",
+                    "Cli_Port": "None"
+                },
+                {
+                    "Device_IP": "172.16.40.133",
+                    "Owner": "Yoni",
+                    "Device_type": "1000D",
+                    "Cli_Port": "None"
+                }
+            ]
+        }
+    ],
+    "Viavi": [
+        {
+            "Name": "Slot_2",
+            "Slot_List": [
+                {
+                    "Port": 1,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 2,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 3,
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": 4,
+                    "Owner": "Dima"
+                }
+            ]
+        },
+        {
+            "Name": "Slot_3",
+            "Slot_List": [
+                {
+                    "Port": 1,
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": 2,
+                    "Owner": "Haim"
+                },
+                {
+                    "Port": 3,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 4,
+                    "Owner": "Yoni"
+                }
+            ]
+        },
+        {
+            "Name": "Slot_4",
+            "Slot_List": [
+                {
+                    "Port": 1,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 2,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 3,
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": 4,
+                    "Owner": "Dima"
+                }
+            ]
+        },
+        {
+            "Name": "Slot_5",
+            "Slot_List": [
+                {
+                    "Port": 1,
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": 2,
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": 3,
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": 4,
+                    "Owner": "Dima"
+                }
+            ]
+        },
+        {
+            "Name": "Slot_6",
+            "Slot_List": [
+                {
+                    "Port": 1,
+                    "Owner": "Shilo"
+                },
+                {
+                    "Port": 2,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 3,
+                    "Owner": "Shilo"
+                },
+                {
+                    "Port": 4,
+                    "Owner": "Dima"
+                }
+            ]
+        },
+        {
+            "Name": "Slot_7",
+            "Slot_List": [
+                {
+                    "Port": 1,
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": 2,
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": 3,
+                    "Owner": "Shilo"
+                },
+                {
+                    "Port": 4,
+                    "Owner": "Shilo"
+                }
+            ]
+        }
+    ],
+    "Veex": [
+        {
+            "Name": "Slot_3",
+            "Slot_List": [
+                {
+                    "Port": 1,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 2,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 3,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 4,
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": 5,
+                    "Owner": "Haim"
+                },
+                {
+                    "Port": 6,
+                    "Owner": "Haim"
+                }
+            ]
+        }
+    ],
+    "Polatis": [
+        {
+            "Name": "ports",
+            "Port_List": [
+                {
+                    "Port": "1 - 17",
+                    "Owner": "Shilo"
+                },
+                {
+                    "Port": "2 - 18",
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": "3 - 19",
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": "4 - 20",
+                    "Owner": "Shilo"
+                },
+                {
+                    "Port": "5 - 21",
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": "6 - 22",
+                    "Owner": "Shilo"
+                },
+                {
+                    "Port": "7 - 23",
+                    "Owner": "Shilo"
+                },
+                {
+                    "Port": "8 - 24",
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": "9 - 25",
+                    "Owner": "Shilo"
+                },
+                {
+                    "Port": "10 - 26",
+                    "Owner": "Shilo"
+                },
+                {
+                    "Port": "11 - 27",
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": "12 - 28",
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": "13 - 29",
+                    "Owner": "Yoni"
+                },
+                {
+                    "Port": "14 - 30",
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": "15 - 31",
+                    "Owner": "Dima"
+                },
+                {
+                    "Port": "16 - 32",
+                    "Owner": "Dima"
+                }
+            ]
+        }
+    ],
+    "Cli_Timestamp": 1684934917.7401679,
+    "Telegram_bot": [
+        {
+            "Name": "Shilo",
+            "Telegram_id": 704975790
+        },
+        {
+            "Name": "Dima",
+            "Telegram_id": 961576601
+        },
+        {
+            "Name": "Haim",
+            "Telegram_id": 487390360
+        },
+        {
+            "Name": "Yoni",
+            "Telegram_id": 1243349611
+        }
+    ]
+}
